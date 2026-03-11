@@ -125,15 +125,29 @@ nav {
     /* Slightly taller header */
 }
 
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.logo-container:hover {
+    transform: scale(1.05);
+}
+
 .logo {
     height: 70px;
     /* Enlarge header logo */
     width: auto;
-    transition: transform 0.3s ease;
 }
 
-.logo:hover {
-    transform: scale(1.05);
+.logo-text {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--primary);
+    letter-spacing: -0.025em;
 }
 
 .nav-links {
@@ -777,6 +791,10 @@ footer p {
 
     .logo {
         height: 40px;
+    }
+
+    .logo-text {
+        font-size: 1.25rem;
     }
 
     .nav-links {
